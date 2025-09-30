@@ -130,7 +130,7 @@ With 100 base Special, Tentacool hits really hard. It also gets some poison move
 
 ### # 34. Kabuto
 
-An inferior choice over Omanyte. Considering it to go to Rock Tunnel's encounter spot soon, replacing the fact Onix is 50%. Gets Harden for badge boosting, Hydro Pump and Slash
+An inferior choice over Omanyte. Now in rock tunnel. Awful. Like the worst rock type to get. Only has scratch and harden until 34 for absorb, 44 for slash and 49 for hydro pump. Gets Harden for badge boosting, Hydro Pump and Slash
 
 ### # 33. Wartortle
 
